@@ -1,44 +1,15 @@
-<div align="center">
+# Jihun Bae (`202311301bae`)
 
-<!-- 상단 배너 (capsule-render) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Jihun%20Bae&fontSize=55&fontAlignY=38&desc=Konkuk%20Univ.%20Computer%20Science%20%7C%20Backend%20%26%20AI&descAlignY=60&descSize=18" width="100%" />
+건국대학교 컴퓨터공학부 복학 준비 중입니다. C, Java, Python, Git/GitHub 기초와 알고리즘·수학을 다시 정리하고 있습니다.
 
-<!-- 타이핑 애니메이션 -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Jihun!;Returning+to+CS+in+March+2027!;Learning+C%2C+Java%2C+Python+%26+Git" alt="Typing SVG" />
-</a>
+## About
+- **Major:** Computer Science & Engineering, Konkuk University
+- **Focus:** C, Java, Python, Git/GitHub, Linear Algebra, Probability & Statistics
+- **Goal:** 2027년 3월 복학 대비 기초 체력 회복 및 미니 프로젝트 기록
 
-</div>
+## Tools
+- **Languages:** C, Java, Python, HTML/CSS/JavaScript
+- **Environment:** Git, GitHub, VS Code, Visual Studio
 
----
-
-### 👨‍💻 About Me
-- 🎓 **Konkuk University** — Computer Science & Engineering
-- 🌱 Currently reviewing **C, Java, Git/GitHub, Linear Algebra, and Probability**
-- 🚀 Building small web & AI projects and preparing for hackathons
-
----
-
-### 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=202311301bae&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=202311301bae&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=202311301bae&theme=tokyonight&hide_border=true" />
-</div>
+## Repositories
+- 대표 저장소는 프로필 상단 **Pinned** 영역에서 확인해 주세요.
