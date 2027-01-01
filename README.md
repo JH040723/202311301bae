@@ -1,15 +1,38 @@
 # Jihun Bae (`202311301bae`)
 
-건국대학교 컴퓨터공학부 복학 준비 중입니다. C, Java, Python, Git/GitHub 기초와 알고리즘·수학을 다시 정리하고 있습니다.
+> Undergraduate CS student at **Konkuk University** preparing to return for 2nd-year coursework in **March 2027** after completing ROK Army service at the **Combined Forces Command (CFC)**.
 
-## About
-- **Major:** Computer Science & Engineering, Konkuk University
-- **Focus:** C, Java, Python, Git/GitHub, Linear Algebra, Probability & Statistics
-- **Goal:** 2027년 3월 복학 대비 기초 체력 회복 및 미니 프로젝트 기록
+---
 
-## Tools
-- **Languages:** C, Java, Python, HTML/CSS/JavaScript
-- **Environment:** Git, GitHub, VS Code, Visual Studio
+## About Me
 
-## Repositories
-- 대표 저장소는 프로필 상단 **Pinned** 영역에서 확인해 주세요.
+- **Education:** B.S. in Computer Science & Engineering, Konkuk University 
+- **Military Service:** Republic of Korea Army, Headquarters Company — ROK-US Combined Forces Command (April 2025 – October 2026)
+- **Recognition:**
+  - Certificate of Achievement (DCoS, DC4 CFC/USFK) — *SUST RXL 2026, FS 26*
+  - Joint Service Achievement Medal (Secretary of DEFENSE, United States of America) 
+
+
+---
+
+## Tech Stack & Environment
+
+
+
+---
+
+## Projects & Concepts
+
+| Project | Description | Status |
+
+---
+
+## Current Study Roadmap (Winter 2026–2027)
+
+
+---
+
+## Connect
+
+- **GitHub:** [@202311301bae](https://github.com/202311301bae)
+- **Location:** Seoul / Seongnam, South Korea
